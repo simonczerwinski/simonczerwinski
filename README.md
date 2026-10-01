@@ -1,33 +1,41 @@
-### Hi there 👋
+# Hi, I'm Simon 👋
 
-Welcome to my GitHub profile, I'm Simon Czerwinski.
+**Senior Full-stack Developer with a strong frontend focus, based in Halmstad, Sweden.**
 
-I'm a Fullstack Developer focusing Frontend based in Halmstad, Sweden. My journey in web development started in the middle of my Senior High School in the year 2011. I started my first job in January 2015 after my studies. I've had the pleasure of working on a variety of projects that have honed my skills in both frontend and backend technologies.
- 
-- 🔭 I’m currently working on my own CMS system built in Nextjs .NET
-- 🌱 I’m currently learning Nextjs 13 app routing
+I've been working professionally in software development since 2015. My experience spans websites, e-commerce, CMS platforms, customer portals and system integrations.
 
-## What You'll Find Here
+I combine hands-on development with technical planning, helping turn business requirements into maintainable solutions. I currently work as a developer and consultant at **Fellowmind**.
 
-This repository serves as a portfolio at [simon.czerwinski.se](https://simon.czerwinski.se) built with React.js ( Under development) where I manage the content from my own CMS.
+## What I work with
 
-Here's what you can explore:
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind CSS
+- **Backend & integrations:** C#, .NET, Node.js and REST APIs
+- **CMS & commerce:** Umbraco, Optimizely and Litium
+- **Databases:** PostgreSQL, SQL Server and Supabase
+- **Cloud & delivery:** Azure, Docker, GitHub Actions and Azure DevOps
 
-### Projects
-- [XState Robot Machine](https://github.com/simonczerwinski/xstate-robot-project)
-- [Siide Music Website](link-to-project) - My upcoming project for my music with music player and AI. You can visit a small landing page from my distributor here: [Siide Music](https://hyperfollow.com/siide) ❤️
-- (Content Management System) built with Nextjs and .NET - Under development. 
+I also use GitHub Copilot and agent workflows to support development, with an emphasis on clear requirements, code review and verification.
 
-## Get in Touch 📫
+## Personal projects
 
-I'm always open to collaboration and new opportunities. If you're interested in working together or just want to connect, feel free to reach out to me:
+### MyBangers
+A platform for discovering music and events, built with Next.js and Supabase. I'm also developing a companion mobile app with React Native and Expo.
 
-- Email: [simon@czerwinski.se](mailto:simon@czerwinski.se)
-- LinkedIn: [Simon Czerwinski](https://www.linkedin.com/in/simon-edward-czerwinski-b0b9297a/)
-- Portfolio Website (Under development): [simonczerwinski.com](https://www.simonczerwinski.com)
+### CableMesh
+An early-stage product exploring how businesses and developers can design API contracts and system integrations through guided workflows and visual mapping.
 
-Let's create amazing web experiences together!
+### Music
+Outside development, I'm a DJ and music producer releasing music as **Siide**.
 
----
+[Listen to Siide](https://hyperfollow.com/siide)
 
-Thank you for visiting my repository. I'm excited to share my journey with you.
+## Project demos
+
+The source code for my personal products is kept private. I'm happy to arrange a live demo and walk through the architecture, technical decisions and selected code as part of a recruitment conversation.
+
+## Get in touch
+
+I'm open to relevant senior development opportunities and technical collaborations.
+
+- [Email](mailto:simon@czerwinski.se)
+- [LinkedIn](https://www.linkedin.com/in/simon-edward-czerwinski-b0b9297a/)

@@ -29,9 +29,13 @@ A music and event discovery platform built with Next.js and Supabase, alongside 
 
 An integration platform focused on API design, visual data mapping, contract validation and implementation generation across connected systems.
 
-Currently in development.
-
 [bridensa.com](https://bridensa.com) — Coming soon.
+
+### Siide
+
+Outside software development, I'm a DJ and music producer releasing music under the artist name **Siide**.
+
+[siidemusic.com](https://siidemusic.com) · [Listen to my music](https://hyperfollow.com/siide)
 
 ### Music
 

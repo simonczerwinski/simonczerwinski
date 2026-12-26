@@ -1,41 +1,49 @@
 # Hi, I'm Simon 👋
 
-**Senior Full-stack Developer with a strong frontend focus, based in Halmstad, Sweden.**
+**Senior Full Stack Developer based in Halmstad, Sweden.**
 
-I've been working professionally in software development since 2015. My experience spans websites, e-commerce, CMS platforms, customer portals and system integrations.
+I've been working professionally in software development since 2015, with experience across web applications, e-commerce, CMS platforms, customer portals and system integrations.
 
-I combine hands-on development with technical planning, helping turn business requirements into maintainable solutions. I currently work as a developer and consultant at **Fellowmind**.
+I currently work as a Senior Full Stack Developer and consultant at **Fellowmind**, combining hands-on development with technical planning, architecture and problem-solving to build scalable and maintainable solutions.
 
-## What I work with
+## Technologies & tools
 
-- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind CSS
-- **Backend & integrations:** C#, .NET, Node.js and REST APIs
+- **Frontend:** React, Next.js, TypeScript, JavaScript and Tailwind CSS
+- **Backend & integrations:** C#, .NET, Node.js, REST APIs and GraphQL
 - **CMS & commerce:** Umbraco, Optimizely and Litium
-- **Databases:** PostgreSQL, SQL Server and Supabase
-- **Cloud & delivery:** Azure, Docker, GitHub Actions and Azure DevOps
+- **Data & storage:** PostgreSQL, SQL Server and Supabase
+- **Mobile:** React Native and Expo
+- **Cloud & DevOps:** Azure, Docker, GitHub Actions and Azure DevOps
 
-I also use GitHub Copilot and agent workflows to support development, with an emphasis on clear requirements, code review and verification.
+I also work with AI-assisted development and agentic workflows, with an emphasis on software quality, testing and verification.
 
 ## Personal projects
 
 ### MyBangers
-A platform for discovering music and events, built with Next.js and Supabase. I'm also developing a companion mobile app with React Native and Expo.
 
-### CableMesh
-An early-stage product exploring how businesses and developers can design API contracts and system integrations through guided workflows and visual mapping.
+A music and event discovery platform built with Next.js and Supabase, alongside a companion mobile app developed with React Native and Expo.
+
+[mybangers.com](https://mybangers.com)
+
+### Bridensa
+
+An integration platform focused on API design, visual data mapping, contract validation and implementation generation across connected systems.
+
+Currently in development.
+
+[bridensa.com](https://bridensa.com) — Coming soon.
 
 ### Music
-Outside development, I'm a DJ and music producer releasing music as **Siide**.
+
+Outside software development, I'm a DJ and music producer releasing music under the artist name **Siide**.
 
 [Listen to Siide](https://hyperfollow.com/siide)
 
 ## Project demos
 
-The source code for my personal products is kept private. I'm happy to arrange a live demo and walk through the architecture, technical decisions and selected code as part of a recruitment conversation.
+Most of my personal projects are maintained in private repositories. Live demos and technical walkthroughs are available on request.
 
 ## Get in touch
-
-I'm open to relevant senior development opportunities and technical collaborations.
 
 - [Email](mailto:simon@czerwinski.se)
 - [LinkedIn](https://www.linkedin.com/in/simon-edward-czerwinski-b0b9297a/)
